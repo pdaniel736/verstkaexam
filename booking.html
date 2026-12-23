@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бронирование — Афиша кинотеатра</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">КиноЗал</a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html#films">Фильмы</a>
+        <div class="dropdown">
+          <a class="dropdown-trigger" href="index.html#schedule">Расписание</a>
+          <div class="dropdown-menu">
+            <a href="index.html#schedule">Сегодня</a>
+            <a href="index.html#schedule">Зал IMAX</a>
+            <a href="booking.html">Бронь мест</a>
+          </div>
+        </div>
+        <a href="booking.html">Бронирование</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="section">
+      <div class="container">
+        <h1>Бронирование билетов</h1>
+        <form class="booking-form" action="booking.html" method="get">
+          <div class="field">
+            <label for="visitor-name">Ваше имя</label>
+            <input id="visitor-name" name="visitor_name" type="text" required minlength="2" placeholder="Алия">
+          </div>
+
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" required pattern="\+?[0-9\s\-()]{10,18}" placeholder="+7 777 000 00 00">
+          </div>
+
+          <div class="field">
+            <label for="movie">Фильм</label>
+            <select id="movie" name="movie" required>
+              <option value="">Выберите фильм</option>
+              <option value="night-flight">Ночной рейс</option>
+              <option value="city-winds">Город ветров</option>
+              <option value="quiet-lighthouse">Тихий маяк</option>
+              <option value="archive-secret">Тайна архива</option>
+              <option value="space-near">Космос рядом</option>
+              <option value="winter-tram">Зимний трамвай</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="tickets">Количество билетов (1–6)</label>
+            <input id="tickets" name="tickets" type="number" min="1" max="6" value="2" required>
+          </div>
+
+          <fieldset class="field radio-group">
+            <legend>Ряд</legend>
+            <label><input type="radio" name="row" value="front" required> Передний</label>
+            <label><input type="radio" name="row" value="middle" checked> Средний</label>
+            <label><input type="radio" name="row" value="vip"> VIP</label>
+          </fieldset>
+
+          <div class="field">
+            <label for="comment">Комментарий</label>
+            <textarea id="comment" name="comment" rows="4" placeholder="Пожелания по местам"></textarea>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Забронировать</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Касса: ул. Абая, 42 • +7 (727) 000-00-00 • afisha@kinozal.example</p>
+      <p>© 2026 КиноЗал</p>
+    </div>
+  </footer>
+</body>
+</html>

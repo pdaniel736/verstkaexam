@@ -6,27 +6,158 @@
   <title>Афиша кинотеатра</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <header>
-    <a href="#top">КиноЗал</a>
-    <nav>
-      <a href="#films">Фильмы</a>
-      <a href="#schedule">Расписание</a>
-      <a href="#contacts">Контакты</a>
-    </nav>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">КиноЗал</a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#films">Фильмы</a>
+        <div class="dropdown">
+          <a class="dropdown-trigger" href="#schedule">Расписание</a>
+          <div class="dropdown-menu">
+            <a href="#schedule">Сегодня</a>
+            <a href="#schedule">Зал IMAX</a>
+            <a href="booking.html">Бронь мест</a>
+          </div>
+        </div>
+        <a href="booking.html">Бронирование</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
   </header>
 
-  <main id="top">
-    <section>
-      <h1>Премьеры и сеансы недели</h1>
-      <p>Смотрите новинки проката в удобном зале с комфортным звуком.</p>
-      <a href="#schedule">Расписание</a>
-      <a href="booking.html">Бронировать</a>
+  <main class="main">
+    <section class="hero">
+      <div class="container hero-box">
+        <h1>Премьеры и сеансы недели</h1>
+        <p>Большой экран, чистый звук и быстрое бронирование билетов онлайн.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">Смотреть сеансы</a>
+          <a class="btn btn-ghost" href="#promo-modal" data-hint="Открыть афишу бонусов">Бонусы зала</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="films" class="section">
+      <div class="container">
+        <h2>В прокате</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="poster poster-a" role="img" aria-label="Постер фильма Ночной рейс">🎬</div>
+            <span class="badge badge-premiere">Премьера</span>
+            <h3>Ночной рейс</h3>
+            <p class="meta">Триллер • 118 мин • 16+ • Рейтинг 8.1</p>
+          </article>
+
+          <article class="card">
+            <div class="poster poster-b" role="img" aria-label="Постер фильма Город ветров">🌆</div>
+            <span class="badge badge-3d">3D</span>
+            <h3>Город ветров</h3>
+            <p class="meta">Фантастика • 134 мин • 12+ • Рейтинг 7.9</p>
+          </article>
+
+          <article class="card">
+            <div class="poster poster-c" role="img" aria-label="Постер фильма Тихий маяк">🌊</div>
+            <span class="badge badge-last">Последний день</span>
+            <h3>Тихий маяк</h3>
+            <p class="meta">Драма • 104 мин • 16+ • Рейтинг 8.4</p>
+          </article>
+
+          <article class="card">
+            <div class="poster poster-d" role="img" aria-label="Постер фильма Тайна архива">🕵️</div>
+            <h3>Тайна архива</h3>
+            <p class="meta">Детектив • 122 мин • 12+ • Рейтинг 7.6</p>
+          </article>
+
+          <article class="card">
+            <div class="poster poster-e" role="img" aria-label="Постер фильма Космос рядом">🚀</div>
+            <span class="badge badge-3d">3D</span>
+            <h3>Космос рядом</h3>
+            <p class="meta">Приключения • 129 мин • 6+ • Рейтинг 8.2</p>
+          </article>
+
+          <article class="card">
+            <div class="poster poster-f" role="img" aria-label="Постер фильма Зимний трамвай">❄️</div>
+            <h3>Зимний трамвай</h3>
+            <p class="meta">Комедия • 96 мин • 12+ • Рейтинг 7.4</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule" class="section">
+      <div class="container">
+        <h2>Расписание сеансов</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Фильм</th>
+                <th>Зал</th>
+                <th>Время</th>
+                <th>Цена</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Ночной рейс</td>
+                <td>Зал 1</td>
+                <td>16:30</td>
+                <td>2200 тг</td>
+              </tr>
+              <tr>
+                <td>Город ветров</td>
+                <td>Зал 3D</td>
+                <td>18:00</td>
+                <td>2600 тг</td>
+              </tr>
+              <tr>
+                <td>Тихий маяк</td>
+                <td>Зал 2</td>
+                <td>19:15</td>
+                <td>2000 тг</td>
+              </tr>
+              <tr>
+                <td>Тайна архива</td>
+                <td>Зал 1</td>
+                <td>20:40</td>
+                <td>2100 тг</td>
+              </tr>
+              <tr>
+                <td>Космос рядом</td>
+                <td>Зал 3D</td>
+                <td>21:30</td>
+                <td>2700 тг</td>
+              </tr>
+              <tr>
+                <td>Зимний трамвай</td>
+                <td>Зал 4</td>
+                <td>22:10</td>
+                <td>1900 тг</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer id="contacts">
-    <p>ул. Абая, 42 • +7 (727) 000-00-00 • 2026</p>
+  <aside id="promo-modal" class="modal" aria-label="Информация о бонусах">
+    <div class="modal-dialog">
+      <a class="modal-close" href="#films" aria-label="Закрыть окно">×</a>
+      <h2>Карта зрителя</h2>
+      <p>Каждый шестой билет в будни со скидкой 30%. Бронируйте места заранее.</p>
+      <a class="btn btn-primary" href="booking.html">Перейти к бронированию</a>
+    </div>
+  </aside>
+
+  <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+
+  <footer id="contacts" class="site-footer">
+    <div class="container footer-inner">
+      <p>Касса: ул. Абая, 42 • +7 (727) 000-00-00 • afisha@kinozal.example</p>
+      <p>© 2026 КиноЗал</p>
+    </div>
   </footer>
 </body>
 </html>
